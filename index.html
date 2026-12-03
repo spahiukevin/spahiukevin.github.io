@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin Spahiu | Finance & Operations</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1220;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #253047;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 75vh;
+            padding: 110px 8%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero p:first-child {
+            color: #38bdf8;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 68px);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .hero h2 {
+            color: #94a3b8;
+            font-size: 24px;
+            font-weight: normal;
+            margin-bottom: 25px;
+        }
+
+        .hero-description {
+            max-width: 650px;
+            color: #cbd5e1;
+            font-size: 17px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 22px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            width: fit-content;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #0369a1;
+        }
+
+        section {
+            padding: 75px 8%;
+            border-top: 1px solid #253047;
+        }
+
+        .section-label {
+            color: #38bdf8;
+            font-size: 13px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        section h2 {
+            font-size: 32px;
+            color: white;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #151f32;
+            border: 1px solid #29364d;
+            border-radius: 10px;
+            padding: 30px;
+            max-width: 850px;
+        }
+
+        .card h3 {
+            color: white;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            margin-bottom: 15px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            max-width: 850px;
+        }
+
+        .skill {
+            background: #151f32;
+            border: 1px solid #334155;
+            color: #cbd5e1;
+            padding: 9px 16px;
+            border-radius: 5px;
+        }
+
+        .contact p {
+            color: #cbd5e1;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        footer {
+            padding: 25px 8%;
+            text-align: center;
+            color: #94a3b8;
+            border-top: 1px solid #253047;
+            font-size: 13px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                min-height: 65vh;
+                padding-top: 80px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">KS.</div>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#project">Project</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <p>WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Kevin Spahiu</h1>
+
+        <h2>Finance | Trade Operations | Data Analytics</h2>
+
+        <p class="hero-description">
+            Interested in financial markets, securities operations,
+            settlement processes and the use of technology to improve
+            financial workflows.
+        </p>
+
+        <a class="button" href="#project">Explore My Work</a>
+    </div>
+
+    <section id="about">
+        <p class="section-label">01 — About</p>
+        <h2>About Me</h2>
+
+        <div class="card">
+            <p>
+                Welcome to my professional portfolio. This website
+                showcases my projects and technical skills at the
+                intersection of finance, operations and technology.
+            </p>
+        </div>
+    </section>
+
+    <section id="project">
+        <p class="section-label">02 — Featured Work</p>
+        <h2>Featured Project</h2>
+
+        <div class="card">
+            <h3>Securities Trade Operations & Settlement Monitor</h3>
+
+            <p>
+                A Python and PostgreSQL application simulating key
+                securities operations processes, including trade
+                validation, settlement processing, exception management
+                and reconciliation.
+            </p>
+
+            <p>
+                Built with Python, Pandas, PostgreSQL, Streamlit and pytest.
+            </p>
+
+            <a class="button"
+               href="https://github.com/spahiukevin/trade-operations-monitor"
+               target="_blank">
+                View on GitHub →
+            </a>
+        </div>
+    </section>
+
+    <section id="skills">
+        <p class="section-label">03 — Technical Expertise</p>
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <span class="skill">Python</span>
+            <span class="skill">Pandas</span>
+            <span class="skill">PostgreSQL</span>
+            <span class="skill">SQL</span>
+            <span class="skill">Streamlit</span>
+            <span class="skill">Git</span>
+            <span class="skill">GitHub</span>
+            <span class="skill">pytest</span>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <p class="section-label">04 — Get in Touch</p>
+        <h2>Contact</h2>
+
+        <p>Email: <a href="mailto:spahi.kevin@gmail.com">
+            spahi.kevin@gmail.com</a></p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/spahiukevin" target="_blank">
+                github.com/spahiukevin
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        © 2026 Kevin Spahiu. All rights reserved.
+    </footer>
+
+</body>
+</html>
